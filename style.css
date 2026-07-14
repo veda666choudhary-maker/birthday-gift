@@ -1,0 +1,30 @@
+#giftBox{
+    font-size:80px;
+    cursor:pointer;
+    transition:.5s;
+}
+
+#giftBox:hover{
+    transform:scale(1.1);
+}
+
+#photoScreen{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.9);
+    justify-content:center;
+    align-items:center;
+    animation:fade .8s;
+}
+
+#photoScreen img{
+    width:320px;
+    border-radius:20px;
+    box-shadow:0 0 30px pink;
+}
+
+@keyframes fade{
+    from{opacity:0;}
+    to{opacity:1;}
+}
